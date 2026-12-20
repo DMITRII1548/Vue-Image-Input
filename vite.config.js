@@ -12,6 +12,7 @@ export default defineConfig({
       name: "VueImageInput",
       // the name of the output files when the build is run
       fileName: "vue3-picture-input",
+      cssFileName: "style",
     },
     rollupOptions: {
       // make sure to externalize deps that shouldn't be bundled
